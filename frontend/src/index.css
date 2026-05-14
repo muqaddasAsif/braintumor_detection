@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* ONE ROW FOR ALL RESULTS */
+.results-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+/* ONE COLUMN PER IMAGE */
+.result-column {
+    border: 1px solid #ccc;
+    padding: 12px;
+    width: 250px;
+    background: #fafafa;
+    border-radius: 6px;
+}
+
+    .result-column img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+    }
+
+/* TEXT BELOW IMAGE */
+.prediction {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: left;
+}
